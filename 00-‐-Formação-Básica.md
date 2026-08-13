@@ -4,7 +4,7 @@ Formação Básica
 01 - [Eletricidade Básica II](https://www.youtube.com/watch?v=hCEgYJ3_eik&list=PL7CjOZ3q8fMeH9XLV-vA4gnNmvYJd7wc4) <br>
 02 - [Curso Gratuito de Instalação elétrica Residencial](https://www.youtube.com/watch?v=z8OLbUxNzgs&list=PLogQNNMiBOEeoRU0IW9YlbZ84rie2QuWk) <br>
 03 - [INSTALAÇÃO ELÉTRICA RESIDENCIA](https://www.youtube.com/playlist?list=PLo7WLk166i6kdZRxYqzMFKFtx_U_-7feh) <br>
-04 - [Curso ELETROPRO](https://eletroresidencial.shop/?utm_medium=paid&utm_source=ig&utm_id=120249828240900036&utm_content=120249904110180036&utm_term=120249904110170036&utm_campaign=120249828240900036&fbclid=PAb21jcATqR2twZG9mAmV4dG4DYWVtATAAYWRpZAGrNqaV2QlUc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGn4zt2wMF_jxX19LRAFx9LwIaDGKS9ENMDV6skujx1ixfDB9IM4lmZqKz8w5o_aem_VNLDp90bfQcD_GrJNKERsA) <br>
+04 - [Curso ELETROPRO](https://eletroresidencial.shop/?utm_medium=paid&utm_source=ig&utm_id=120249828240900036&utm_content=120249904110180036&utm_term=120249904110170036&utm_campaign=120249828240900036&fbclid=PAb21jcATqR2twZG9mAmV4dG4DYWVtATAAYWRpZAGrNqaV2QlUc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGn4zt2wMF_jxX19LRAFx9LwIaDGKS9ENMDV6skujx1ixfDB9IM4lmZqKz8w5o_aem_VNLDp90bfQcD_GrJNKERsA) - [[BASE]] <br>
 
 05 - [Curso de Comandos Elétricos](https://www.youtube.com/playlist?list=PLbsw_zYXS04NtAUOJsTkSy30QxLvl8Akb) <br>
 06 - [Instalação Elétrica Residencial](https://www.youtube.com/playlist?list=PLcM_9ac5HuwO13G6CpYZOpkbfIrBUsTV4) <br>
