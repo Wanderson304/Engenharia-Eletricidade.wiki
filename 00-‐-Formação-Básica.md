@@ -15,4 +15,5 @@ Formação Básica
 
 **Outros**
 
+[Série Instalação Elétrica Residencial](https://www.youtube.com/playlist?list=PL4w364BKU19BGR7bgq_9YgScbIzErb-JZ) - Vários vídeos - [[BASE]] <br> 
 [Diferença entre corrente ALTERNADA e corrente CONTÍNUA? Por que usar corrente ALTERNADA ou CONTÍNUA?](https://www.youtube.com/watch?v=ftrFwrtZmKY) <br>
