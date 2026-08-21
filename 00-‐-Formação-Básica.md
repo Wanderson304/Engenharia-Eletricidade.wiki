@@ -2,7 +2,7 @@ Formação Básica
 
 [Anotações](https://loop.cloud.microsoft/p/eyJ3Ijp7InQiOiJlOTE5YzE0OC1kNWE5LTQ3OTItOGM3Ni03ZmQyYjYxYmE5MGYifSwicCI6eyJ0IjoiYzA0N2RkNGEtNmQ5Yi00YWM1LWFmNDYtOTdjNDZjODJlYjgzIn0sImkiOnsiaSI6ImMwNDdkZDRhLTZkOWItNGFjNS1hZjQ2LTk3YzQ2YzgyZWI4MyJ9LCJjIjowfQ) <br>
 
-00 - [Eletricidade Básica](https://www.youtube.com/watch?v=kLUt4ZAJuPk&list=PLXqWj8C4VgUgLZE2hPqtdzc42lQTGTl3g) - Aula 3 - ... <br>
+00 - [Eletricidade Básica](https://www.youtube.com/watch?v=kLUt4ZAJuPk&list=PLXqWj8C4VgUgLZE2hPqtdzc42lQTGTl3g) - Aula 3 - 10:00 <br>
 01 - [Eletricidade Básica II](https://www.youtube.com/watch?v=hCEgYJ3_eik&list=PL7CjOZ3q8fMeH9XLV-vA4gnNmvYJd7wc4) <br>
 02 - [Curso Gratuito de Instalação elétrica Residencial](https://www.youtube.com/watch?v=z8OLbUxNzgs&list=PLogQNNMiBOEeoRU0IW9YlbZ84rie2QuWk) <br>
 03 - [INSTALAÇÃO ELÉTRICA RESIDENCIA](https://www.youtube.com/playlist?list=PLo7WLk166i6kdZRxYqzMFKFtx_U_-7feh) <br>
