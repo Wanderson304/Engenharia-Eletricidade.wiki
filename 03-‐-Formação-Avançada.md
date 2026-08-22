@@ -2,8 +2,8 @@
 
 [[Obs:]] Foco em curso de eletricista industrial presencial 
 
-[Formação Eletricidade Residencial, Industrial e Predial](https://escolapiping.com.br/curso/eletricidade-residencial-industrial-e-predial/) - [[BASE]] <br>
 [Curso Projeto Elétrico com Autocad](https://www.youtube.com/playlist?list=PLNH4ivJScbPpgUeAcSpov4XXUGg3XNYLh) <br>
+[Formação Eletricidade Residencial, Industrial e Predial](https://escolapiping.com.br/curso/eletricidade-residencial-industrial-e-predial/) - Presencial - [[BASE]] <br>
 [ESTUDO DE CASO: Projeto Elétrico Industrial](https://www.youtube.com/watch?v=zAWlMYVA1fo) <br>
 [Formação Projetista de Instalações Elétricas Industriais](https://eletricaacademy.com.br/curso/projetoeletricoindustrial) <br>
 
