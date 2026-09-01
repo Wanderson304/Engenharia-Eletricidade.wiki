@@ -1,6 +1,6 @@
 **Formação Avançada**
 
-[[Obs:]] Foco em curso de eletricista industrial presencial 
+[[Obs:]] Foco em curso de eletricista predial e industrial presencial 
 
 [Curso Projeto Elétrico com Autocad](https://www.youtube.com/playlist?list=PLNH4ivJScbPpgUeAcSpov4XXUGg3XNYLh) <br>
 [Formação Eletricidade Residencial, Industrial e Predial](https://escolapiping.com.br/curso/eletricidade-residencial-industrial-e-predial/) - Presencial - [[BASE]] <br>
