@@ -2,3 +2,4 @@
 
 [Curso desenho, layout e projeto painel elétrico](https://www.udemy.com/course/desenho-painel-eletrico/?srsltid=AfmBOoqjFS4drHoMg5XUFBfZwRErJOfIdrujE-dXVdmOvEwvz_AFYEXa&couponCode=26BBPAA2MX) <br>
 [CURSO COMPLETO DE ELETRICIDADE BÁSICA](https://www.youtube.com/watch?v=sUuqKz8oVFs) <br>
+[MANUAL PRÁTICO DO ELETRICISTA RESIDENCIAL](https://eletricabr.brenvix.site/?utm_source=FB&utm_campaign=BID+CAP+EL%C3%89TRICA+BR++%5B14%2F09%5D%7C52547504857473&utm_medium=C1%7C52547504858473&utm_content=IMG+3+%E2%80%94+C%C3%B3pia%7C52551214494273&utm_term=Facebook_Desktop_Feed&utm_id=52547504857473&fbclid=IwY2xjawWNGRJleHRuA2FlbQEwAHBkb2YFYWRpZAAAL8uIfEdhc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH02gPf2G06yN1CuhoCH2HM3_cQKnbY33qUk86v_S9aTS80m77X1-aLIfr5gL_aem_P7kgogQtZzcX0cJ2a2MoZA) - [[BASE]] <br>
