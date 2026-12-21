@@ -2,6 +2,8 @@
 
 Obs: Der preferencia pelo uso do Software Revit
 
+Associado a [Leitura e Interpretação de Projetos](https://github.com/Wanderson304/Engenharia-Eletricidade/wiki/04-%E2%80%90-Leitura-e-Interpreta%C3%A7%C3%A3o-de-Projetos) <br>
+
 [Entenda o que é BIM na Construção! | Cortes BIM](https://www.youtube.com/watch?v=bJLZOgRVhY4) <br>
 [Curso de BIM GRATUITO - EBPÓS](https://www.youtube.com/watch?v=04pHGGwHcjA) <br>
 
