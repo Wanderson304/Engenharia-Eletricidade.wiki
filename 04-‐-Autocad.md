@@ -1,5 +1,7 @@
 **Autocad**
 
+Associado a [Engenharia Eletricidade / BIM](https://github.com/Wanderson304/Engenharia-Eletricidade/wiki/04-%E2%80%90-BIM) <br>
+
 [Curso AutoCAD do Zero - 2018 - 2019](https://www.youtube.com/playlist?list=PLZWejvfw_3Tkapo0IKXluqyHUBHPFj0S6) <br>
 [Curso de AutoCAD Básico](https://www.youtube.com/playlist?list=PLFVUrXYB__la1r-xxJdw3vAc0d3L7h6Ba) <br>
 
